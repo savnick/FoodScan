@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<model type="com.apple.IDECoreDataModeler.DataModel" documentVersion="1.0" lastSavedToolsVersion="24299" systemVersion="25A362" minimumToolsVersion="Automatic" sourceLanguage="Swift" userDefinedModelVersionIdentifier="">
+    <entity name="ProductCache" representedClassName="ProductCache" syncable="YES" codeGenerationType="class">
+        <attribute name="barcode" attributeType="String"/>
+        <attribute name="brands" optional="YES" attributeType="String"/>
+        <attribute name="categories" optional="YES" attributeType="String"/>
+        <attribute name="imageUrl" optional="YES" attributeType="String"/>
+        <attribute name="ingredientsJson" optional="YES" attributeType="String"/>
+        <attribute name="isQRCode" attributeType="Boolean" defaultValueString="NO"/>
+        <attribute name="nutriscoreGrade" optional="YES" attributeType="String"/>
+        <attribute name="nutritionGrades" optional="YES" attributeType="String"/>
+        <attribute name="productName" optional="YES" attributeType="String"/>
+        <attribute name="qrContent" optional="YES" attributeType="String"/>
+        <attribute name="scanDate" attributeType="Date" defaultDateTimeInterval="0"/>
+    </entity>
+</model>
